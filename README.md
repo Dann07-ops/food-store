@@ -2,7 +2,7 @@
 
 Trabajo Práctico Integrador · **Programación IV** · Tecnicatura Universitaria en Programación a Distancia (UTN)
 
-**Alumno:** Daniel Alfredo Oscar Alderete · Legajo 118814
+**Alumno:** Daniel Alfredo Oscar Alderete 
 
 - **Repositorio:** https://github.com/Dann07-ops/TPI-Programci-n-IV
 - **Video de demostración:** https://youtu.be/SX48VyhSDX8
